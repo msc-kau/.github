@@ -30,7 +30,9 @@ If the task is unclear, ask the project lead before making a large change.
 Our general development workflow is:
 
 ```text
-Notion Task
+Approved ClickUp task (TO DO)
+    ↓
+Start work (IN PROGRESS)
     ↓
 Create Branch
     ↓
@@ -40,7 +42,7 @@ Local Testing
     ↓
 Push Changes
     ↓
-Pull Request
+Pull Request linked in ClickUp (REVIEW)
     ↓
 Code Review
     ↓
@@ -50,25 +52,20 @@ Approval
     ↓
 Merge
     ↓
-Task Completed
+Record acceptance in ClickUp (COMPLETE)
 ```
 
 ---
 
-## Notion vs GitHub
+## ClickUp and GitHub
 
 We intentionally separate project management from software development.
 
-### Notion is used for
+### ClickUp is used for
 
-- Projects
-- Tasks
-- Deadlines
-- Planning
-- Meetings
-- Roadmaps
-- Team responsibilities
-- Progress tracking
+- Approved work and assignments
+- Deliverables, acceptance criteria, and deadlines
+- Blockers, decisions, and acceptance
 
 ### GitHub is used for
 
@@ -82,7 +79,7 @@ We intentionally separate project management from software development.
 
 Do not duplicate the entire project-management workflow inside GitHub.
 
-A Notion task may contain a link to the related Pull Request or GitHub Issue when useful.
+Add the pull request and verification results to the ClickUp task. Share internal task URLs only in authorized private pull requests.
 
 ---
 
@@ -90,7 +87,7 @@ A Notion task may contain a link to the related Pull Request or GitHub Issue whe
 
 Before starting development:
 
-1. Open the assigned task in Notion.
+1. Open your assigned task in Microsoft KAU → لجنة التقنية in ClickUp.
 2. Read the requirements carefully.
 3. Confirm the expected output.
 4. Check the relevant repository.
@@ -767,7 +764,7 @@ GitHub Issues are primarily used for technical matters such as:
 - Repository-specific improvements
 - Technical investigations
 
-General team tasks and planning belong in Notion unless the project defines otherwise.
+Committee assignments, planning, and decisions belong in ClickUp.
 
 ---
 
@@ -801,7 +798,7 @@ Testing complete
 Pull Request reviewed
 Changes merged
 Documentation updated
-Notion task updated
+Acceptance recorded in ClickUp
 No known critical issue remaining
 ```
 
@@ -812,7 +809,7 @@ No known critical issue remaining
 After your Pull Request is merged:
 
 1. Confirm the change works in the intended environment.
-2. Update the related Notion task.
+2. Record the result in ClickUp. The reviewer records acceptance before the task moves to COMPLETE.
 3. Document important decisions if required.
 4. Remove the old local branch when appropriate.
 
