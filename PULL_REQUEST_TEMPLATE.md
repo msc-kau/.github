@@ -18,13 +18,11 @@ What does this Pull Request solve?
 
 ## Related Work
 
-### Notion Task
+### ClickUp Task
 
-Add the related Notion task if available:
+Link this pull request and its verification results from the assigned ClickUp task. Include an internal task URL here only in an authorized private pull request.
 
-```text
-Notion:
-```
+<!-- ClickUp task link (authorized private PRs only) -->
 
 ### GitHub Issue
 
